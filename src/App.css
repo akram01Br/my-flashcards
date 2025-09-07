@@ -1,0 +1,66 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 50px;
+}
+
+.flashcard-container {
+  border: 5px solid black;
+  border-radius: 20px;
+  padding: 80px 120px;
+  cursor: pointer;
+  background: white;
+  font-size: 2.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  transition: border-color 0.3s, transform 0.3s;
+  max-width: 90%;
+}
+
+.flashcard-container:hover {
+  transform: scale(1.05);
+}
+
+.buttons {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 20px 40px;
+  font-size: 2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:nth-child(1) {
+  background-color: #4caf50;
+  color: white;
+}
+
+button:nth-child(2) {
+  background-color: #f44336;
+  color: white;
+}
